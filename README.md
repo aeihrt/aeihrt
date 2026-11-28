@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="gif/Adventure Time Dance GIF.gif" width="700" height="650"/>
-  <img src="gif/1.gif" width="700" height="650"/><br/>
-  <img src="gif/Adventure Time Cake GIF by Cartoon Network (1).gif" width="700" height="650"/><br/>
-  <img src="gif/Adventure Time Cake GIF by Cartoon Network.gif" width="700" height="650"/><br/>
+  <img src="Flying%20Harry%20Potter%20GIF%20by%20WBGames.gif" width="700"/><br/>
+  <img src="Harry%20Potter%20Magic%20GIF%20by%20WBGames.gif" width="700"/><br/>
+  <img src="Harry%20Potter%20Magic%20GIF%20by%20WBGames%20%281%29.gif" width="700"/><br/>
+  <img src="Harry%20Potter%20Magic%20GIF%20by%20WBGames%20%282%29.gif" width="700"/><br/>
+  <img src="Harry%20Potter%20Magic%20GIF%20by%20WBGames%20%283%29.gif" width="700"/><br/>
+  <img src="Harry%20Potter%20Magic%20GIF%20by%20WBGames%20%284%29.gif" width="700"/>
 </p>
